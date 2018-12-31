@@ -13,9 +13,9 @@ To contribute to repo, you must meet the following prerequisites:
 
 1. `brew install postgresql` — Installs [Postgres](https://www.postgresql.org/).
 2. `brew services start postgresql` — Starts Postgres.
-3. `createuser -s brandonbaker40` — Creates database user.
+3. `createuser -s foo` — Creates database user.
 4. `psql` — Logs into Postgres instance.
-5. `CREATE DATABASE development_db;` — Creates development database.
+5. `CREATE DATABASE turbo_invoice_backend_development;` — Creates development database.
 6. `\q` — Logs out of Postgres.
 
 ### Setting Up the Repo
